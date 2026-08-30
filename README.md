@@ -1,3 +1,5 @@
+
+
 # DBdex
 
 Like a Pokédex, but for your database. Uses AI to answer questions about your database data or schema using natural language.
@@ -107,7 +109,7 @@ Use the `--debug` CLI option to show logs in the console.
 Clone the repository and install in development mode:
 
 ```
-git clone https://github.com/yourusername/dbdex.git
+git clone https://github.com/Finndersen/dbdex.git
 cd dbdex
 make install
 ```
